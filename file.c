@@ -15,6 +15,7 @@
 #include "orangefs-bufmap.h"
 #include <linux/fs.h>
 #include <linux/pagemap.h>
+#include <linux/filelock.h>
 
 static int flush_racache(struct inode *inode)
 {
